@@ -45,6 +45,11 @@ Use the shortcode `[wpc_carousel]` in any Page, Post, or Text Widget.
 
 ### Advanced Filtering
 
+**Filter by Tag:**
+```shortcode
+[wpc_carousel tag="featured"]
+```
+
 **Show only FREE products:**
 ```shortcode
 [wpc_carousel free_only="true"]
@@ -64,6 +69,7 @@ Use the shortcode `[wpc_carousel]` in any Page, Post, or Text Widget.
 | `orderby` | Sort by: `date`, `price`, `sales`, `rand`, `title` | `date` | `orderby="sales"` |
 | `order` | Order direction: `ASC` or `DESC` | `DESC` | `order="ASC"` |
 | `category` | Filter by Category Slug | `''` | `category="summer-collection"` |
+| `tag` | Filter by Product Tag Slug | `''` | `tag="featured"` |
 | `free_only` | Show only free products (`true`/`false`) | `false` | `free_only="true"` |
 
 ## Requirements
