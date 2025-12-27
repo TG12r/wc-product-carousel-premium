@@ -1,8 +1,8 @@
 <?php
 /**
- * Plugin Name: WooCommerce free Carousel
- * Plugin URI:  https://github.com/TG12r/wc-product-carousel
- * Description: A robust and free product carousel for WooCommerce.
+ * Plugin Name: WooCommerce Premium Carousel
+ * Plugin URI:  https://github.com/TG12r/wc-product-carousel-premium
+ * Description: A robust and premium product carousel for WooCommerce.
  * Version:     1.0.0
  * Author:      Tomás Hoyos
  * Author URI:  https://github.com/TG12r
