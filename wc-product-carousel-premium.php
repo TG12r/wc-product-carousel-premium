@@ -42,6 +42,7 @@ class WPC_Premium_Carousel {
 			'orderby'   => 'date', // date, price, sales, rand, title
 			'order'     => 'DESC', // ASC, DESC
 			'category'  => '',
+			'tag'       => '',
 			'free_only' => 'false',
 		), $atts, 'wpc_carousel' );
 
@@ -80,14 +81,25 @@ class WPC_Premium_Carousel {
 				break;
 		}
 
-		if ( ! empty( $atts['category'] ) ) {
-			$query_args['tax_query'] = array(
-				array(
+		// Tax Query Container
+		if ( ! empty( $atts['category'] ) || ! empty( $atts['tag'] ) ) {
+			$query_args['tax_query'] = array( 'relation' => 'AND' );
+
+			if ( ! empty( $atts['category'] ) ) {
+				$query_args['tax_query'][] = array(
 					'taxonomy' => 'product_cat',
 					'field'    => 'slug',
 					'terms'    => explode( ',', $atts['category'] ),
-				),
-			);
+				);
+			}
+
+			if ( ! empty( $atts['tag'] ) ) {
+				$query_args['tax_query'][] = array(
+					'taxonomy' => 'product_tag',
+					'field'    => 'slug',
+					'terms'    => explode( ',', $atts['tag'] ),
+				);
+			}
 		}
 
 		$products = new WP_Query( $query_args );

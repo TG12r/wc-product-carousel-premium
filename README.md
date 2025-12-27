@@ -1,13 +1,11 @@
 # WooCommerce Premium Carousel
 
-**Created by:** Tomás Hoyos  
-**Tags:** woocommerce, carousel, slider, product slider, responsive  
-**Requires at least:** 5.0  
-**Tested up to:** 6.4  
-**Requires PHP:** 7.4  
-**License:** GPLv2 or later  
+![WordPress](https://img.shields.io/badge/WordPress-5.0%2B-0073AA?style=flat-square&logo=wordpress&logoColor=white)
+![WooCommerce](https://img.shields.io/badge/WooCommerce-3.0%2B-96588a?style=flat-square&logo=woocommerce&logoColor=white)
+![License](https://img.shields.io/badge/License-GPL--2.0%2B-46b450?style=flat-square)
+![PHP](https://img.shields.io/badge/PHP-7.4%2B-777bb4?style=flat-square&logo=php&logoColor=white)
 
-A robust, premium-styled product carousel for WooCommerce. Features a modern glassmorphism design, flexible sorting options, and full responsiveness using SwiperJS.
+A robust, premium-styled product carousel for WooCommerce. Features a modern design, flexible sorting options, and full responsiveness using SwiperJS.
 
 ## 🌟 Features
 
